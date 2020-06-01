@@ -10,3 +10,7 @@ De lamp kun je doormiddel van HTTP request bedienen. Hiermee kun je RGBA waardes
 * [Settings](settings)  
 * [HTTP versturen](http)  
 * [Keys & Controls](keys-controls)  
+
+# Software
+
+* [Demo editor](demo-editor)
