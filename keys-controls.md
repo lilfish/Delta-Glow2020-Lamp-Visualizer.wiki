@@ -17,7 +17,18 @@ Je kunt ook een voorbeeld effect aanzetten door op `E` te drukken. Dit zorgt er 
 
 | Key | Beschrijving |
 | ------ | ------ |
-| W | cell |
-| A | cell |
-| A | cell |
-| A | cell |
+| **Beweging** | ------ |
+| W | Naar voren bewegen |
+| A | Naar links bewegen |
+| S | Naar achter bewegen |
+| D | Naar rechts bewegen |
+| **Camera** | ------ |
+| I | Naar boven roteren |
+| J | Naar links roteren |
+| K | Naar achter roteren |
+| L | Naar rechts roteren |
+| O | Rotatie snelheid verhogen |
+| P | Rotatie snelheid verlagen |
+| **Extra** | ------ |
+| ESC | Game afsluiten |
+| E | Demo effect starten |
